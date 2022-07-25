@@ -37,7 +37,8 @@ Placeholder for schemas
 | column name  | data type   | details  |
 |---|---|---|
 | `id`  | integer  | not null, primary key |
-| `tag` | string  | not null |
+| `tag` | string  | not null, indexed |
+| `category` | string  | not null, indexed |
 | `created_at`  |  datetime  | not null  |
 | `updated_at`  |  datetime  | not null  |
 
