@@ -46,8 +46,8 @@ Placeholder for schemas
 | column name  | data type   | details  |
 |---|---|---|
 | `id`  | integer  | not null, primary key |
-| `tag_id` | string  | not null, indexed |
-| `rec_id` | string  | not null |
+| `tag_id` | integer  | not null, indexed |
+| `rec_id` | integer  | not null |
 | `created_at`  |  datetime  | not null  |
 | `updated_at`  |  datetime  | not null  |
 
@@ -60,6 +60,7 @@ Placeholder for schemas
 | `last_name` | string  | not null  |
 | `email` | string  | not null, indexed, unique |
 | `city` | string  |  |
+| `city_id` | integer  | not null, indexed |
 | `country` | string  |  |
 | `password_digest`  | string  | not null  |
 | `session_token`  | string   | not null, indexed, unique  |
@@ -67,5 +68,6 @@ Placeholder for schemas
 | `updated_at`  |  datetime  | not null  |
 
 * index on `email`, unique: true
+* index on `city_id`, unique: true
 * index on `session_token`, unique: true
 
