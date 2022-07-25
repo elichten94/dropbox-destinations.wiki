@@ -33,7 +33,6 @@ Placeholder for schemas
 | `updated_at`  |  datetime  | not null  |
 
 
-
 ## `tags`
 | column name  | data type   | details  |
 |---|---|---|
@@ -41,7 +40,6 @@ Placeholder for schemas
 | `tag` | string  | not null |
 | `created_at`  |  datetime  | not null  |
 | `updated_at`  |  datetime  | not null  |
-
 
 
 ## `tags-recommendation joins table`
@@ -53,4 +51,21 @@ Placeholder for schemas
 | `created_at`  |  datetime  | not null  |
 | `updated_at`  |  datetime  | not null  |
 
+
+## `users`
+| column name  | data type   | details  |
+|---|---|---|
+| `id`  | integer  | not null, primary key  |
+| `first_name` | string  | not null  |
+| `last_name` | string  | not null  |
+| `email` | string  | not null, indexed, unique |
+| `city` | string  |  |
+| `country` | string  |  |
+| `password_digest`  | string  | not null  |
+| `session_token`  | string   | not null, indexed, unique  |
+| `created_at`  |  datetime  | not null  |
+| `updated_at`  |  datetime  | not null  |
+
+* index on `email`, unique: true
+* index on `session_token`, unique: true
 
