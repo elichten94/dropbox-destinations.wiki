@@ -13,14 +13,6 @@ Placeholder for schemas
 | `created_at`  |  datetime  | not null  |
 | `updated_at`  |  datetime  | not null  |
 
-## `cities`
-| column name  | data type   | details  |
-|---|---|---|
-| `id`  | integer  | not null, primary key  |
-| `city` | string  | not null, indexed  |
-| `created_at`  |  datetime  | not null  |
-| `updated_at`  |  datetime  | not null  |
-
 
 ## `reviews`
 | column name  | data type   | details  |
