@@ -6,7 +6,7 @@ Placeholder for schemas
 | `id`  | integer  | not null, primary key  |
 | `rec_name` | string  | not null, indexed  |
 | `description` | text | not null |
-| `city_name` | integer | not null |
+| `city` | integer | not null |
 | `state` | integer | |
 | `country` | integer |not null |
 | `created_at`  |  datetime  | not null  |
